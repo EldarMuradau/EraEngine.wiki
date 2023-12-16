@@ -14,7 +14,7 @@ For example:
 
         public override void Start()
         {
-            Console.WriteLine("User script");
+            Debug.Log("User script");
         }
     }
 
