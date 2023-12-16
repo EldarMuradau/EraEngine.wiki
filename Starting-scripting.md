@@ -12,7 +12,6 @@ For example:
 
     public class TestScript : Script
     {
-
         public override void Start()
         {
             Debug.Log("User script");
