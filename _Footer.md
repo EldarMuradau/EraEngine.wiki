@@ -1,6 +1,3 @@
-
-***
-
 [Eldar Muradov (LinkedIn)](https://www.linkedin.com/in/eldar-muradov/)
 
 <p align="center">
