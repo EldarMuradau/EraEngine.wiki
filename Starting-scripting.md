@@ -6,6 +6,7 @@ First of all every user script must be a public class inharited from `Script` cl
 For example:
 
     using EraScriptingCore.Domain;
+    using EraScriptingCore.Core;
 
     namespace EraScriptingProjectTemplate;
 
