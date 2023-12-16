@@ -22,7 +22,12 @@ Era Engine uses .NET 8.0 Native AOT. This allows developers to write scripts in 
 ### Prerequisites
 * Visual Studio 2019/2022
 * NET 8.0
-* C++ 17
+
+### Dependencies
+* PhysX 4.1
+* DirectX 12
+* EnTT
+* ImGUI
 
 ***
 
