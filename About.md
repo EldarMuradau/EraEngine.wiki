@@ -20,7 +20,7 @@ ImGui is integrated into the engine to create intuitive and customizable user in
 Era Engine uses .NET 8.0 Native AOT. This allows developers to write scripts in C# with all the benefits of .NET, including high performance and a rich class library.
 
 ### Prerequisites
-* Visual Studio 2019/2022
+* Visual Studio 2022
 * NET 8.0
 
 ### Dependencies
