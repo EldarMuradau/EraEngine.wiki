@@ -5,6 +5,11 @@ Position, Scale and Rotations are `System.Numerics` structs, which are SIMD-acce
 
 `TransformComponent` has different methods to manupulate with entities transform:
 
+    // This methods are used to get current transform matrix components
+    Vector3 GetPosition()
+    Quaternion GetRotation()
+    Vector3 GetScale()
+
     // This method is used to set current position from basis coordinates
     void SetPosition(Vector3 position, bool sync = true)
 
