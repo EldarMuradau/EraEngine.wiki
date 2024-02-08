@@ -32,5 +32,5 @@ Soon other collision state callbacks will be part on scripting. Now it's only co
 Every `Script` class also implements `EComponent` abstract class. That's why you can use `EEntity Entity` field to
 get current entity.
 
-`EEntity` objects is a central objects, which owns components and represents a single engine entity on the scene (or prefab).
-By default, every `EEntity` has a `TransformComponent` in `Dictionary<string, EComponent> Components`.
+`EEntity` objects is a central objects, which owns components and represents a single game entity on the scene (or prefab).
+By default, every `EEntity` has a `TransformComponent` in `ComponentsContainer Components`.
