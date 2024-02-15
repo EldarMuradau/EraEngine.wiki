@@ -32,43 +32,48 @@ Game Objects in Era Engine is a basic game entity used by the game engine.
 
 ## `EEntity` public constructors
 
-- `EEntity()` is a default constructor
-- `EEntity(string name, EEntityFilter filter)` used to set object's name and filter mask
-- `EEntity(int id, string name, EEntityFilter filter = default)` used to set up object's id, name and filter mask (optional).
+    //  Default constructor
+    EEntity() { ... }
+ 
+    // Used to set object's name and filter mask
+    EEntity(string name, EEntityFilter filter) { ... }
+
+    // Used to set up object's id, name and filter mask (optional)
+    EEntity(int id, string name, EEntityFilter filter = default) { ... }
 
 ## `EEntity` public methods
 
-    // Is used to get component from entity by it's type
-    T? GetComponent<T>() where T : EComponent, new() 
+    // Used to get component from entity by it's type
+    T? GetComponent<T>() where T : EComponent, new() { ... }
 
-    //  Is used to create component and call it's virtual InitializeComponentInternal(...) method (only for basic components like RigidbodyComponent etc.)
-    T CreateComponent<T>(params object[] args) where T : EComponent, new()
+    //  Used to create component and call it's virtual InitializeComponentInternal(...) method (only for basic components like RigidbodyComponent etc.)
+    T CreateComponent<T>(params object[] args) where T : EComponent, new()  { ... }
 
     //  Used to remove a component. Trigger `bool sync` is used to sync it with the game engine. Don't set it to `true` for you custom components
-    void RemoveComponent<T>(bool sync = false) where T : EComponent, new()
+    void RemoveComponent<T>(bool sync = false) where T : EComponent, new()  { ... }
 
     // Used to instantiate a game ebject using it's template
-    static EEntity Instantiate(EEntity original, Vector3 position, Quaternion rotation, EEntity? parent = null)
+    static EEntity Instantiate(EEntity original, Vector3 position, Quaternion rotation, EEntity? parent = null)  { ... }
 
     // Used to instantiate a game ebject using it's template
-    static EEntity Instantiate(EEntity original, EEntity? parent = null)
+    static EEntity Instantiate(EEntity original, EEntity? parent = null)  { ... }
 
     // Used to copy a component by it's reference
-    EComponent CopyComponent(EComponent component)
+    EComponent CopyComponent(EComponent component)  { ... }
 
-    // used to remove a child object from `Childs`
-    void RemoveChild(EEntity entity)
+    // Used to remove a child object from Childs
+    void RemoveChild(EEntity entity)  { ... }
 
     // Used to release a game object manualy
-    void Release()
+    void Release()  { ... }
 
 ## Pipeline
 
     // Called at the beginning of the scene simulation. Calls `void Start()` from every alive component from the ComponentsContainer field
-    void Start()
+    void Start()  { ... }
 
     // Called every frame by the game engine. Calls `void Update(float dt)` from every alive component from the ComponentsContainer field
-    void Update(float dt)
+    void Update(float dt)  { ... }
 
 ## EEntityFilter
 
