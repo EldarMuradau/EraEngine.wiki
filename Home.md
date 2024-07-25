@@ -6,4 +6,6 @@ Welcome to the EraEngine wiki!
 ![NORMALS](https://github.com/EldarMuradov/EraEngine/assets/101048266/acabc37a-e7fd-4ffb-8ad1-4fcaa3c570b0)
 
 
-![Снимок экрана (685)](https://github.com/EldarMuradov/EraEngine/assets/101048266/957e93c2-c38b-4357-86b2-834fc89c2e54)
+![(685)](https://github.com/EldarMuradov/EraEngine/assets/101048266/957e93c2-c38b-4357-86b2-834fc89c2e54)
+
+Currently engine support only RELEASE configuration. 
