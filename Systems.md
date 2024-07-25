@@ -23,7 +23,7 @@ Example:
     }
 
 ## Registering a system
-All user's systems are automatically registered over the reflection mechanism.
+All user's systems are automatically registered over the reflection mechanism. But to add sustem to the working pipeline you should add it to system configuration json file. 
 If you want to clear all systems or re-register your system you can do it as follows:
 
     ESystemManager.RegisterSystem<BackgroundServiceSystem>(); // Implicit registration
