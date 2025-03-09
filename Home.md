@@ -7,5 +7,3 @@ Welcome to the EraEngine wiki!
 
 
 ![(685)](https://github.com/EldarMuradov/EraEngine/assets/101048266/957e93c2-c38b-4357-86b2-834fc89c2e54)
-
-Currently engine support only RELEASE configuration. 
