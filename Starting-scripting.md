@@ -1,5 +1,5 @@
 ## Getting started
-Era Engine supports .NET 8.0 Native AOT compilation for user scripting libraries.
+Era Engine supports .NET 8.0 Native AOT / Runtime compilation for user scripting libraries.
 
 First of all every user script must be a public class inharited from `Script` class. 
 
@@ -39,9 +39,12 @@ If you want to wait for a signal you can do it like this:
 
     public class WaitScript : Script
     {
-        public override void Start()
+        public override void Update()
         {
-            while(!IsSignaled("Game_Launched"));
+            if(!IsSignaled("Game_Launched"))
+            {
+                return;
+            }
             // Do some critical logic
         }
     }
