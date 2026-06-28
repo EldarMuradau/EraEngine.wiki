@@ -12,5 +12,3 @@ To set log level you can use this enum:
         Warning,
         Error
     }
-
-Configuring DEBUG option in Build Manager launches CPU/GPU Profilers, prints all warnings/errors in console and monitors projects health.
