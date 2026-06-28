@@ -41,7 +41,7 @@ If you want to wait for a signal you can do it like this:
     {
         public override void Update()
         {
-            if(!IsSignaled("Game_Launched"))
+            if (!IsSignaled("Game_Launched"))
             {
                 return;
             }
